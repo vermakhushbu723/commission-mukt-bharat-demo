@@ -1,0 +1,47 @@
+:root {
+  /* Indian tricolor (tiranga) palette */
+  --ink: #11226b;          /* navy blue — Ashoka chakra */
+  --paper: #ffffff;        /* white band */
+  --paper-2: #f3f6fc;      /* soft navy-tinted panel */
+  --accent: #ef7a17;       /* deep saffron — readable for text/buttons */
+  --accent-d: #d76c10;     /* darker saffron (hover) */
+  --saffron: #ff9933;      /* India saffron — used in tricolor bands */
+  --green: #138808;        /* India green */
+  --muted: #5a6478;
+  --line: #e3e7f1;
+  --dark: #11226b;         /* navy panels */
+  --dark-2: #1a2c80;
+  --on-dark: #b3bcd9;      /* muted text on navy */
+  font-family: 'Inter', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+/* keep anchored sections clear of the sticky navbar when jumped to */
+[id] { scroll-margin-top: 90px; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+a { color: inherit; text-decoration: none; }
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+}
+
+p { margin: 0; }
+
+button { font-family: inherit; cursor: pointer; }
+
+::selection { background: var(--accent); color: #fff; }
